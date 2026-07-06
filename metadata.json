@@ -1,0 +1,6 @@
+{
+  "name": "Product Store and Admin Panel",
+  "description": "An elegant, dark-themed online store with an admin control panel to add products, a shopping cart, and quick checkout via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
